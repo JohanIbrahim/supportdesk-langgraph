@@ -1,0 +1,9 @@
+[server]
+port = 8501
+# HTTPS with a self-signed certificate for localhost (run Streamlit from the project folder)
+sslCertFile = ".streamlit/cert.pem"
+sslKeyFile = ".streamlit/key.pem"
+
+[client]
+# Hide Streamlit's "Deploy" button and developer menu items from staff and customers
+toolbarMode = "minimal"

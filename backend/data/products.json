@@ -1,0 +1,16 @@
+[
+  {"name": "Wireless Keyboard", "price_rm": 89.00, "in_stock": true, "warranty_months": 12,
+   "features": ["Bluetooth and 2.4 GHz USB receiver", "Quiet low-profile keys", "Up to 12 months on 2 AA batteries", "Works with Windows, macOS, Android"]},
+  {"name": "27-inch Monitor", "price_rm": 749.00, "in_stock": true, "warranty_months": 12,
+   "features": ["27-inch IPS, 2560 x 1440", "75 Hz refresh rate", "HDMI and DisplayPort", "Height-adjustable stand"]},
+  {"name": "USB-C Hub", "price_rm": 129.00, "in_stock": true, "warranty_months": 12,
+   "features": ["7-in-1: 2 x USB-A, HDMI 4K, SD and microSD, USB-C 100 W power pass-through", "Aluminium body", "Plug and play, no driver"]},
+  {"name": "Webcam", "price_rm": 65.00, "in_stock": true, "warranty_months": 12,
+   "features": ["1080p at 30 fps", "Built-in microphone", "Privacy shutter", "Clips on laptops and monitors"]},
+  {"name": "Laptop Stand", "price_rm": 55.00, "in_stock": false, "warranty_months": 12,
+   "features": ["Aluminium, folds flat", "6 height levels", "Fits laptops from 10 to 16 inches"]},
+  {"name": "Wireless Mouse", "price_rm": 49.00, "in_stock": true, "warranty_months": 12,
+   "features": ["Silent clicks", "Adjustable 800 to 1600 DPI", "USB-C rechargeable"]},
+  {"name": "Noise-cancelling Headphones", "price_rm": 299.00, "in_stock": true, "warranty_months": 12,
+   "features": ["Active noise cancelling", "Up to 30 hours battery", "Bluetooth 5.3, multipoint", "Foldable with carry case"]}
+]

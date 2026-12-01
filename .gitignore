@@ -1,0 +1,22 @@
+# Secrets: never commit the real .env, certificate keys or database dumps
+.env
+.streamlit/*.pem
+*.key
+*.dump
+*.backup
+*.sql.gz
+
+# Evaluation raw results (the report is copied to docs/EVAL_REPORT.md)
+evaluation/eval_results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
