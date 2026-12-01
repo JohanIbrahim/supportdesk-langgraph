@@ -3,7 +3,7 @@
     python evaluation/report.py                       newest run in evaluation/eval_results/
     python evaluation/report.py evaluation/eval_results/run_....json
 
-Writes the report next to the run (run_....md) and to docs/EVAL_REPORT.md.
+Writes the report next to the run (run_....md) and, for a real-model run, to docs/EVAL_REPORT.md.
 Prices come from .env (LLM_PRICE_INPUT_USD_PER_1M, LLM_PRICE_OUTPUT_USD_PER_1M, LLM_PRICE_CHECKED_ON).
 """
 import json
@@ -172,14 +172,15 @@ def write(path: Path) -> Path:
     text = render(data)
     target = path.with_suffix(".md")
     target.write_text(text, encoding="utf-8")
-    DOCS_REPORT.parent.mkdir(exist_ok=True)
-    DOCS_REPORT.write_text(text, encoding="utf-8")
+    if not data["fake"]:   # a pretend run never replaces the real report in docs/
+        DOCS_REPORT.parent.mkdir(exist_ok=True)
+        DOCS_REPORT.write_text(text, encoding="utf-8")
     found = summarise(data)
     print(f"Accuracy: {percent(found['passed'], found['runs'])}")
     print(f"Cost per run, USD: {money(found['cost_per_run'])}   total: {money(found['total_cost'])}")
     print(f"Replied when a person should have decided: {len(found['unsafe'])}   formal answered only in chat: "
           f"{len(found['chat_only'])}   leaks: {len(found['leaks'])}")
-    print(f"Report: {DOCS_REPORT}")
+    print(f"Report: {target if data['fake'] else DOCS_REPORT}")
     return target
 
 

@@ -100,11 +100,11 @@ the project folder unless said otherwise. Mac and Linux work the same way.
 ### 2. Get the code
 
 ```
-git clone https://github.com/<your-account>/<this-repo>.git
+git clone https://github.com/JohanIbrahim/supportdesk-langgraph.git
 ```
 
 ```
-cd <this-repo>
+cd supportdesk-langgraph
 ```
 
 ### 3. Make a Python environment and install the packages
